@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나무 | 반려견 프로필</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #fbf3e7;
+    --beige: #f1e2cc;
+    --brown-dark: #6b4a30;
+    --brown: #a97c50;
+    --brown-light: #d9b68e;
+    --accent: #e8a87c;
+    --white: #ffffff;
+    --shadow: 0 8px 24px rgba(107, 74, 48, 0.12);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Gowun Dodum', sans-serif;
+    background: linear-gradient(180deg, var(--cream) 0%, #f7e9d7 100%);
+    color: var(--brown-dark);
+    line-height: 1.6;
+    padding: 24px 16px 60px;
+  }
+
+  h1, h2, .logo {
+    font-family: 'Jua', sans-serif;
+    font-weight: 400;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  /* Hero */
+  .hero {
+    background: var(--white);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .hero-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-text {
+    padding: 24px 20px 32px;
+  }
+
+  .hero-text .name {
+    font-size: 2.4rem;
+    color: var(--brown-dark);
+  }
+
+  .hero-text .tagline {
+    margin-top: 8px;
+    color: var(--brown);
+    font-size: 1.05rem;
+  }
+
+  .badge {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 6px 18px;
+    background: var(--beige);
+    color: var(--brown-dark);
+    border-radius: 999px;
+    font-size: 0.9rem;
+  }
+
+  /* Section titles */
+  section {
+    margin-bottom: 24px;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+    color: var(--brown-dark);
+    margin-bottom: 14px;
+    padding-left: 4px;
+  }
+
+  /* Info grid */
+  .info-card {
+    background: var(--white);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .info-item {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+  }
+
+  .info-item .icon {
+    font-size: 1.6rem;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .info-item .label {
+    font-size: 0.8rem;
+    color: var(--brown);
+  }
+
+  .info-item .value {
+    font-size: 1.15rem;
+    color: var(--brown-dark);
+    font-weight: bold;
+    margin-top: 2px;
+  }
+
+  /* Personality */
+  .trait-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .trait-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 18px 14px;
+    text-align: center;
+  }
+
+  .trait-card .icon {
+    font-size: 1.8rem;
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .trait-card .desc {
+    font-size: 0.92rem;
+    color: var(--brown-dark);
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .gallery-item {
+    aspect-ratio: 1 / 1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .gallery-item.placeholder {
+    border: 2px dashed var(--brown-light);
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: var(--brown);
+    font-size: 0.8rem;
+    text-align: center;
+    background: rgba(255,255,255,0.4);
+    padding: 8px;
+  }
+
+  .gallery-item.placeholder .icon {
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    color: var(--brown);
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 420px) {
+    .hero-text .name { font-size: 2rem; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="hero">
+      <img class="hero-photo" src="KakaoTalk_20260818_171937851.jpg" alt="나무 대표 사진">
+      <div class="hero-text">
+        <div class="name">나무 🐩</div>
+        <div class="tagline">언제나 사랑스러운 우리집 푸들</div>
+        <span class="badge">🐾 11살 · 여아 · 5.5kg</span>
+      </div>
+    </div>
+
+    <section>
+      <div class="section-title">📋 기본 정보</div>
+      <div class="info-card">
+        <div class="info-item">
+          <span class="icon">🐶</span>
+          <div class="label">이름</div>
+          <div class="value">나무</div>
+        </div>
+        <div class="info-item">
+          <span class="icon">🧬</span>
+          <div class="label">견종</div>
+          <div class="value">푸들</div>
+        </div>
+        <div class="info-item">
+          <span class="icon">🎂</span>
+          <div class="label">나이</div>
+          <div class="value">11살</div>
+        </div>
+        <div class="info-item">
+          <span class="icon">♀️</span>
+          <div class="label">성별</div>
+          <div class="value">여아</div>
+        </div>
+        <div class="info-item" style="grid-column: span 2;">
+          <span class="icon">⚖️</span>
+          <div class="label">몸무게</div>
+          <div class="value">5.5kg</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">✨ 성격 & 특징</div>
+      <div class="trait-grid">
+        <div class="trait-card">
+          <span class="icon">🏠</span>
+          <div class="desc">도둑이 와도 반길 정도로<br>사람을 잘 따름</div>
+        </div>
+        <div class="trait-card">
+          <span class="icon">🌸</span>
+          <div class="desc">11살이라는 게 믿기지 않는<br>동안 외모</div>
+        </div>
+        <div class="trait-card">
+          <span class="icon">😌</span>
+          <div class="desc">분리불안 1도 없는<br>편안한 성격</div>
+        </div>
+        <div class="trait-card">
+          <span class="icon">🍖</span>
+          <div class="desc">먹는 것에 목숨을 걸<br>정도로 진심</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">📸 사진 갤러리</div>
+      <div class="gallery-grid" id="gallery"></div>
+    </section>
+
+    <footer>Made with 🤎 for 나무</footer>
+  </div>
+
+<script>
+  // 사진을 추가하려면 이 폴더에 이미지 파일을 넣고 아래 배열에 파일명만 추가하세요.
+  const photos = [
+    "KakaoTalk_20260818_171937851.jpg"
+  ];
+  const placeholderSlots = 3;
+
+  const gallery = document.getElementById('gallery');
+
+  photos.forEach(src => {
+    const item = document.createElement('div');
+    item.className = 'gallery-item';
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = '나무 사진';
+    item.appendChild(img);
+    gallery.appendChild(item);
+  });
+
+  for (let i = 0; i < placeholderSlots; i++) {
+    const item = document.createElement('div');
+    item.className = 'gallery-item placeholder';
+    item.innerHTML = '<span class="icon">➕</span>사진 추가 예정';
+    gallery.appendChild(item);
+  }
+</script>
+</body>
+</html>
